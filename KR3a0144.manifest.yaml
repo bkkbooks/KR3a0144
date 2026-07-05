@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0144_001.yaml, hash: 'sha256:213439c02f4d34f1f978282ba75c726e7337dcc6aec743b8ed87315e35f3883a'}
+  - {seq: 1, filename: KR3a0144_001.yaml, hash: 'sha256:8d8eb1d91c6b16fd2a30269fddc4e718816cf9b2cab04b66f8061aef105afe42'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0144_001.markers.yaml, hash: 'sha256:fdaca26f1091dff540cfd03f08413db614ee1f30357e63502e127e7add58e03a'}
+  - {seq: 1, role: markers, filename: assets/KR3a0144_001.markers.yaml, hash: 'sha256:c299eb301ad55f57844786f5aa86052b632e03e07532451184411bd2c2751dea'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 蔣子萬機論
   type: section
   level: 1
-hash: sha256:4884779c98fd45ee6d4c46eb52a097246ef698946b9db6a4143f316f001fe64b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e3175ecb30c71edf99236fc158409e4561dd759f1adbea6b351f0d8677833b72
