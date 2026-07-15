@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3a0144/v1
 canonical_location: https://kanripo.org/bkk/KR3a0144/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 蔣子萬機論一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0144_001.yaml, hash: 'sha256:8d8eb1d91c6b16fd2a30269fddc4e718816cf9b2cab04b66f8061aef105afe42'}
+  - {seq: 1, filename: KR3a0144_001.yaml, hash: 'sha256:b6cf0b165425bb115a2791a962f49d7d68f35d8f8add286d55f8f7b8ef477987'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0144_001.markers.yaml, hash: 'sha256:c299eb301ad55f57844786f5aa86052b632e03e07532451184411bd2c2751dea'}
+  - {seq: 1, role: markers, filename: assets/KR3a0144_001.markers.yaml, hash: 'sha256:94f0f2e5f7738da2ae681125285d7d284736c4a8834f8bb9b6e3bf81be6433ad'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 蔣子萬機論
   type: section
   level: 1
-hash: sha256:e3175ecb30c71edf99236fc158409e4561dd759f1adbea6b351f0d8677833b72
+hash: sha256:2d3bb7e2cac94ffc19f4c965b6f9cc37ee0522bdbdf0d17252e32229a0c8fdf8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
